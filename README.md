@@ -32,5 +32,4 @@ The project is organized to facilitate readability and maintainability:
 ## 🚀 Setup & Installation
 
 1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/TU_USUARIO/HeriBooks-REST-API.git](https://github.com/TU_USUARIO/HeriBooks-REST-API.git)
+
